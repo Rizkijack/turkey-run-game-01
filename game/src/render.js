@@ -1,4 +1,4 @@
-// Gobble Run — the renderer: paints the world, the HUD and the screens onto one
+// Fowl Play — the renderer: paints the world, the HUD and the screens onto one
 // canvas. The playfield is a fixed 1280x720 logical area scaled to the window;
 // nothing here knows about the screen size. All art is drawn with canvas paths,
 // so the game ships no image files.
@@ -631,10 +631,10 @@ export function createRenderer(canvas) {
 
   function drawTitle(state, best) {
     overlay(0.45);
-    text(ctx, 'GOBBLE RUN', FIELD.width / 2, 150, 96, '#ffd97a', 'center', 900, 'rgba(40,10,0,0.9)');
-    text(ctx, 'A  T H A N K S G I V I N G  E S C A P E', FIELD.width / 2, 212, 26, PALETTE.text, 'center', 700);
+    text(ctx, 'FOWL PLAY', FIELD.width / 2, 150, 96, '#ffd97a', 'center', 900, 'rgba(40,10,0,0.9)');
+    text(ctx, 'T O M ’ S  T H A N K S G I V I N G  E S C A P E', FIELD.width / 2, 212, 26, PALETTE.text, 'center', 700);
     drawTurkey(FIELD.width / 2 - 180, 470, { runPhase: state.time * 6, scale: 1.9 });
-    text(ctx, 'The farmer is coming. The oven is hot.', FIELD.width / 2 + 120, 420, 24, PALETTE.text, 'center', 600);
+    text(ctx, 'Tom is on the run. The oven is hot.', FIELD.width / 2 + 120, 420, 24, PALETTE.text, 'center', 600);
     text(ctx, 'Run 1000 m to the forest — and live.', FIELD.width / 2 + 120, 452, 24, PALETTE.text, 'center', 600);
     text(ctx, 'PRESS SPACE OR CLICK TO RUN', FIELD.width / 2, 540, 30, '#7ed957', 'center', 800, 'rgba(0,0,0,0.6)');
     text(ctx, 'SPACE / ↑ / CLICK — jump      ↓ / S — slide under the knife      P — pause      M — sound', FIELD.width / 2, 592, 18, PALETTE.muted, 'center', 600);

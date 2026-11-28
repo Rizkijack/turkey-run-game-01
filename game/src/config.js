@@ -1,4 +1,4 @@
-// Gobble Run — every tuning number and colour in one place.
+// Fowl Play — every tuning number and colour in one place.
 // The playfield is a fixed 1280x720 logical area; the renderer scales it to the
 // window, so no rule below depends on the screen size.
 
@@ -91,4 +91,4 @@ export const PALETTE = {
 export const FONT = 'system-ui, -apple-system, "Segoe UI", sans-serif';
 
 /** Where the best score and distance are kept between visits (this browser only). */
-export const BEST_KEY = 'gobble-run.best';
+export const BEST_KEY = 'fowl-play.best';

@@ -1,4 +1,4 @@
-// Gobble Run — boot and the one loop: input is read every frame, the world
+// Fowl Play — boot and the one loop: input is read every frame, the world
 // advances in fixed 1/60 s steps (several in a slow frame, none in a fast one),
 // and the renderer paints what is there. The game moves between four screens:
 // title, play, paused and game over.
@@ -169,7 +169,7 @@ function runGame() {
     }
   });
 
-  announce('Gobble Run. Press Space or click to start.');
+  announce('Fowl Play. Press Space or click to start.');
   requestAnimationFrame(frame);
 }
 

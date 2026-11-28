@@ -1,4 +1,4 @@
-// Gobble Run — the simulation: the turkey, the farmer on its tail, the obstacles,
+// Fowl Play — the simulation: the turkey, the farmer on its tail, the obstacles,
 // the pickups and the stages from the farmyard to the kitchen. Pure logic, no
 // drawing: render.js paints whatever is in state. Fixed 1/60 s steps.
 
