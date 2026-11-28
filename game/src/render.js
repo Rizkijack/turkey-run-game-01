@@ -632,7 +632,7 @@ export function createRenderer(canvas) {
   function drawTitle(state, best) {
     overlay(0.45);
     text(ctx, 'FOWL PLAY', FIELD.width / 2, 150, 96, '#ffd97a', 'center', 900, 'rgba(40,10,0,0.9)');
-    text(ctx, 'T O M ’ S  T H A N K S G I V I N G  E S C A P E', FIELD.width / 2, 212, 26, PALETTE.text, 'center', 700);
+    text(ctx, 'T O M ’ S  T U R K E Y  E S C A P E', FIELD.width / 2, 212, 26, PALETTE.text, 'center', 700);
     drawTurkey(FIELD.width / 2 - 180, 470, { runPhase: state.time * 6, scale: 1.9 });
     text(ctx, 'Tom is on the run. The oven is hot.', FIELD.width / 2 + 120, 420, 24, PALETTE.text, 'center', 600);
     text(ctx, 'Run 1000 m to the forest — and live.', FIELD.width / 2 + 120, 452, 24, PALETTE.text, 'center', 600);
