@@ -69,9 +69,11 @@ export function createRenderer(canvas) {
 
   function drawTurkey(x, feetY, opts) {
     const { runPhase = 0, sliding = false, jumping = false, invuln = 0, shield = false, scale = 1 } = opts;
-    if (invuln > 0 && Math.floor(invuln * 12) % 2 === 0) return; // blink while invulnerable
     ctx.save();
     ctx.translate(x, feetY);
+    // While invulnerable the turkey pulses faintly, never vanishes: a blink
+    // that hides it reads as a glitch to anyone playing.
+    if (invuln > 0) ctx.globalAlpha = 0.55 + 0.35 * Math.abs(Math.sin(invuln * 10));
     ctx.scale(scale * 1.15, scale * 1.15);
     if (sliding) ctx.scale(1.25, 0.72);
     // Shadow.
